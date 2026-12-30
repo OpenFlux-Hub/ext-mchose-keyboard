@@ -1,0 +1,35 @@
+{
+  "name": "@openflux/ext-mchose-keyboard",
+  "version": "1.0.1",
+  "private": false,
+  "type": "module",
+  "description": "OpenFlux SDK v1 flagship device extension for MCHOSE GT 75, God 60, Ace 60/68/75, Jet 75, Mix 87, and GLW/QHW keyboards.",
+  "license": "MIT",
+  "author": "Estrella Kuta <estrellakuta@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OpenFlux-Hub/ext-mchose-keyboard.git"
+  },
+  "main": "./src/index.js",
+  "files": [
+    "manifest.json",
+    "src",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "react": ">=19.0.0",
+    "lucide-react": ">=1.0.0",
+    "@openflux/ui-kit": "^1.0.0"
+  },
+  "keywords": [
+    "openflux",
+    "openflux-extension",
+    "sdk-v1",
+    "device",
+    "mchose-keyboard"
+  ],
+  "scripts": {
+    "verify": "echo \"Run via OpenFlux host: node source/tools/verify-ext.mjs <this-repo>\"",
+    "pack": "echo \"Run via OpenFlux host: node source/tools/build-afext.mjs <this-repo>\""
+  }
+}
